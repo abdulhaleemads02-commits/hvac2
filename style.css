@@ -23,7 +23,7 @@
   .wrap { max-width: 560px; margin: 0 auto; padding: 0 20px; }
   header.top { background: #ffffff; border-bottom: 1px solid var(--line); padding: calc(10px + env(safe-area-inset-top, 0px)) 0 10px; }
   header.top .wrap { text-align: center; }
-  .logo { max-width: 600%; height: 40px; width: auto; display: inline-block; vertical-align: middle; }
+  .logo { max-width: 60%; height: 40px; width: auto; display: inline-block; vertical-align: middle; }
   .hero { position: relative; overflow: hidden; margin-top: 16px; padding: 30px 20px 22px; border-radius: 16px; background: #14304d; color: #ffffff; text-align: center; }
   .hero::before { content: ""; position: absolute; left: 0; right: 0; top: 0; height: 6px; background: linear-gradient(90deg, #2b7fa8, #e8812c); }
   .hero h1 { color: #ffffff; margin-top: 4px; }
